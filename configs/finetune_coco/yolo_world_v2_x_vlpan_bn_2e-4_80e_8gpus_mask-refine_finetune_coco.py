@@ -18,8 +18,8 @@ base_lr = 2e-4
 weight_decay = 0.05
 train_batch_size_per_gpu = 16
 load_from = 'pretrained_models/yolo_world_x_clip_t2i_bn_2e-3adamw_32xb16-100e_obj365v1_goldg_cc250k_train_lviseval-8698fbfa.pth'
-# text_model_name = '../pretrained_models/clip-vit-base-patch32-projection'
-text_model_name = 'openai/clip-vit-base-patch32'
+text_model_name = '../pretrained_models/clip-vit-base-patch32-projection'
+# text_model_name = 'openai/clip-vit-base-patch32'
 persistent_workers = False
 
 # model settings
@@ -112,6 +112,7 @@ train_dataloader = dict(
     batch_size=train_batch_size_per_gpu,
     collate_fn=dict(type='yolow_collate'),
     dataset=coco_train_dataset)
+
 test_pipeline = [
     *_base_.test_pipeline[:-1],
     dict(type='LoadText'),
@@ -120,6 +121,7 @@ test_pipeline = [
         meta_keys=('img_id', 'img_path', 'ori_shape', 'img_shape',
                    'scale_factor', 'pad_param', 'texts'))
 ]
+
 coco_val_dataset = dict(
     _delete_=True,
     type='MultiModalDataset',

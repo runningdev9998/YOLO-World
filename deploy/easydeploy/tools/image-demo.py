@@ -1,5 +1,5 @@
 # Copyright (c) OpenMMLab. All rights reserved.
-from projects.easydeploy.model import ORTWrapper, TRTWrapper  # isort:skip
+from easydeploy.model import ORTWrapper, TRTWrapper  # isort:skip
 import os
 import random
 from argparse import ArgumentParser
