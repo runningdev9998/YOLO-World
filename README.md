@@ -1,19 +1,5 @@
 <div align="center">
 <img src="./assets/yolo_logo.png" width=60%>
-<br>
-<a href="https://scholar.google.com/citations?hl=zh-CN&user=PH8rJHYAAAAJ">Tianheng Cheng</a><sup><span>2,3,*</span></sup>, 
-<a href="https://linsong.info/">Lin Song</a><sup><span>1,📧,*</span></sup>,
-<a href="https://yxgeee.github.io/">Yixiao Ge</a><sup><span>1,🌟,2</span></sup>,
-<a href="http://eic.hust.edu.cn/professor/liuwenyu/"> Wenyu Liu</a><sup><span>3</span></sup>,
-<a href="https://xwcv.github.io/">Xinggang Wang</a><sup><span>3,📧</span></sup>,
-<a href="https://scholar.google.com/citations?user=4oXBp9UAAAAJ&hl=en">Ying Shan</a><sup><span>1,2</span></sup>
-</br>
-
-\* Equal contribution 🌟 Project lead 📧 Corresponding author
-
-<sup>1</sup> Tencent AI Lab,  <sup>2</sup> ARC Lab, Tencent PCG
-<sup>3</sup> Huazhong University of Science and Technology
-<br>
 <div>
 
 [![arxiv paper](https://img.shields.io/badge/Project-Page-green)](https://wondervictor.github.io/)
@@ -35,8 +21,6 @@
 **YOLO-World is still under active development!**
 
 We recommend that everyone **use English to communicate on issues**, as this helps developers from around the world discuss, share experiences, and answer questions together.
-
-For business licensing and other related inquiries, don't hesitate to contact `yixiaoge@tencent.com`.
 
 ## 🔥 Updates 
 `[2025-2-8]:` We release a new YOLO-World-V2.1, which includes new pre-trained weights and training code for image prompts. Please see the update [YOLO-World-V2.1-Blog](./docs/update_20250123.md) for details.\
@@ -68,13 +52,10 @@ For business licensing and other related inquiries, don't hesitate to contact `y
 
 YOLO-World is under active development and please stay tuned ☕️! 
 If you have suggestions📃 or ideas💡,**we would love for you to bring them up in the [Roadmap](https://github.com/AILab-CVC/YOLO-World/issues/109)** ❤️!
-> YOLO-World 目前正在积极开发中📃，如果你有建议或者想法💡，**我们非常希望您在 [Roadmap](https://github.com/AILab-CVC/YOLO-World/issues/109) 中提出来** ❤️！
 
 ## [FAQ (Frequently Asked Questions)](https://github.com/AILab-CVC/YOLO-World/discussions/149)
 
 We have set up an FAQ about YOLO-World in the discussion on GitHub. We hope everyone can raise issues or solutions during use here, and we also hope that everyone can quickly find solutions from it.
-
-> 我们在GitHub的discussion中建立了关于YOLO-World的常见问答，这里将收集一些常见问题，同时大家可以在此提出使用中的问题或者解决方案，也希望大家能够从中快速寻找到解决方案
 
 
 ## Highlights & Introduction
@@ -252,18 +233,6 @@ See [`demo`](./demo) for more details
 ## Acknowledgement
 
 We sincerely thank [mmyolo](https://github.com/open-mmlab/mmyolo), [mmdetection](https://github.com/open-mmlab/mmdetection), [GLIP](https://github.com/microsoft/GLIP), and [transformers](https://github.com/huggingface/transformers) for providing their wonderful code to the community!
-
-## Citations
-If you find YOLO-World is useful in your research or applications, please consider giving us a star 🌟 and citing it.
-
-```bibtex
-@inproceedings{Cheng2024YOLOWorld,
-  title={YOLO-World: Real-Time Open-Vocabulary Object Detection},
-  author={Cheng, Tianheng and Song, Lin and Ge, Yixiao and Liu, Wenyu and Wang, Xinggang and Shan, Ying},
-  booktitle={Proc. IEEE Conf. Computer Vision and Pattern Recognition (CVPR)},
-  year={2024}
-}
-```
 
 ## Licence
 YOLO-World is under the GPL-v3 Licence and is supported for commercial usage. If you need a commercial license for YOLO-World, please feel free to contact us.
